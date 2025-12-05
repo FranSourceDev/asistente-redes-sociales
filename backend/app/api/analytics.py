@@ -418,3 +418,4 @@ async def get_analytics_summary(
         "avg_posts_per_day": round(len(posts) / 30, 1)
     }
 
+

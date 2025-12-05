@@ -101,3 +101,4 @@ class PostListResponse(BaseModel):
     page: int
     per_page: int
 
+

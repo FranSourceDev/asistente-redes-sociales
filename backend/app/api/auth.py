@@ -144,3 +144,4 @@ async def update_me(
         created_at=current_user.created_at
     )
 
+

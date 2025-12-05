@@ -67,3 +67,4 @@ class SocialAccountSummary(BaseModel):
     profile_picture_url: Optional[str] = None
     is_connected: bool = True
 
+

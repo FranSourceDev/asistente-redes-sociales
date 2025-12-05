@@ -205,3 +205,4 @@ export const usePostsStore = create<PostsState>((set, get) => ({
   clearError: () => set({ error: null }),
 }))
 
+
